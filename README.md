@@ -1,6 +1,6 @@
 # Purr & Co — Interactive Cat Adoption Prototype
 
-![Purr & Co home screen](images/03-home.webp)
+![Purr & Co home screen](03-home.webp)
 
 Purr & Co is an interactive website prototype for cat adoption, designed in Figma for an Introduction to Interaction Design course. Instead of showing visitors a long list of cats and leaving them to guess, it guides them through a short journey: answer three questions, get matched with a cat that fits their lifestyle, then go through a simple adoption flow.
 
@@ -41,121 +41,121 @@ All 19 screens of the prototype, in flow order:
 
 The opening loading screen, with Timo and Lilo running while the match journey starts.
 
-![01 · Loading](images/01-loading.webp)
+![01 · Loading](01-loading.webp)
 
 ### 02 · Loading — running
 
 The loading animation in progress, with the progress bar moving toward the home screen.
 
-![02 · Loading — running](images/02-loading-running.webp)
+![02 · Loading — running](02-loading-running.webp)
 
 ### 03 · Home
 
 The home screen: the idea, the three steps (Match, Adopt, Care), and the start of the quiz.
 
-![03 · Home](images/03-home.webp)
+![03 · Home](03-home.webp)
 
 ### 04 · Match quiz — Question 1
 
 First quiz question about how the visitor's day usually looks, with progress shown.
 
-![04 · Match quiz — Question 1](images/04-quiz-q1.webp)
+![04 · Match quiz — Question 1](04-quiz-q1.webp)
 
 ### 05 · Match quiz — Question 2
 
 Second question about the visitor's favourite thing to do with a cat.
 
-![05 · Match quiz — Question 2](images/05-quiz-q2.webp)
+![05 · Match quiz — Question 2](05-quiz-q2.webp)
 
 ### 06 · Match quiz — Question 3
 
 Third question: if your cat were a word, which one? This answer decides the match.
 
-![06 · Match quiz — Question 3](images/06-quiz-q3.webp)
+![06 · Match quiz — Question 3](06-quiz-q3.webp)
 
 ### 07 · Match result — Mochi
 
 Mochi's match result with her percentage and personality balance.
 
-![07 · Match result — Mochi](images/07-result-mochi.webp)
+![07 · Match result — Mochi](07-result-mochi.webp)
 
 ### 08 · Match result — Biscuit
 
 Biscuit's match result with his percentage and personality balance.
 
-![08 · Match result — Biscuit](images/08-result-biscuit.webp)
+![08 · Match result — Biscuit](08-result-biscuit.webp)
 
 ### 09 · Match result — Luna
 
 Luna's match result with her percentage and personality balance.
 
-![09 · Match result — Luna](images/09-result-luna.webp)
+![09 · Match result — Luna](09-result-luna.webp)
 
 ### 10 · Cat details — Mochi
 
 Mochi's full profile: age, traits, care notes, and the adopt action.
 
-![10 · Cat details — Mochi](images/10-details-mochi.webp)
+![10 · Cat details — Mochi](10-details-mochi.webp)
 
 ### 11 · Cat details — Biscuit
 
 Biscuit's full profile: age, traits, care notes, and the adopt action.
 
-![11 · Cat details — Biscuit](images/11-details-biscuit.webp)
+![11 · Cat details — Biscuit](11-details-biscuit.webp)
 
 ### 12 · Cat details — Luna
 
 Luna's full profile: age, traits, care notes, and the adopt action.
 
-![12 · Cat details — Luna](images/12-details-luna.webp)
+![12 · Cat details — Luna](12-details-luna.webp)
 
 ### 13 · Adoption form
 
 The adoption request form demo, with tap-to-fill fields.
 
-![13 · Adoption form](images/13-adopt.webp)
+![13 · Adoption form](13-adopt.webp)
 
 ### 14 · Confirmation
 
 Confirmation that the adoption request was sent.
 
-![14 · Confirmation](images/14-confirmation.webp)
+![14 · Confirmation](14-confirmation.webp)
 
 ### 15 · Credits
 
 The credits screen for the project.
 
-![15 · Credits](images/15-credits.webp)
+![15 · Credits](15-credits.webp)
 
 ### 16 · Feedback
 
 A feedback screen with star ratings for design, ease of use, matching, and overall experience.
 
-![16 · Feedback](images/16-feedback.webp)
+![16 · Feedback](16-feedback.webp)
 
 ### 17 · Our Cats — Meet Timo and Lilo
 
 Meet Timo and Lilo, the two real cats behind Purr & Co and the reason every match starts with a quiz.
 
-![17 · Our Cats — Meet Timo and Lilo](images/17-our-cats.webp)
+![17 · Our Cats — Meet Timo and Lilo](17-our-cats.webp)
 
 ### 18 · Overlay — Timo
 
 A small interactive overlay that appears for Timo.
 
-![18 · Overlay — Timo](images/18-overlay-timo.webp)
+![18 · Overlay — Timo](18-overlay-timo.webp)
 
 ### 19 · Overlay — Lilo
 
 A small interactive overlay that appears for Lilo.
 
-![19 · Overlay — Lilo](images/19-overlay-lilo.webp)
+![19 · Overlay — Lilo](19-overlay-lilo.webp)
 
 ## Prototype flow overview
 
 The full canvas inside Figma, with arrows showing how the screens connect through the prototype flow — from loading and Home, through the quiz, results, and cat details, to adoption, confirmation, feedback, and the Timo and Lilo overlays.
 
-![Purr & Co prototype flow overview with connection arrows](images/20-prototype-flow.webp)
+![Purr & Co prototype flow overview with connection arrows](figma%20project%20prototype.png)
 
 ## Tools
 
